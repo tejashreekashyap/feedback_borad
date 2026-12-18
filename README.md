@@ -1,2 +1,14 @@
-# feedback_borad
-A feedback board is a shared space where users or team members submit, discuss, and upvote ideas, bug reports, or improvements in one ranked, searchable place. Instead of letting requests scatter across emails, chats, or support tickets, each entry typically includes a title, description, tags or category, vote count, comments, and a status
+# Product Feedback Board
+
+Frontend-only app built with React and JavaScript.
+
+## Run
+
+    npm install
+    npm run dev
+
+Open the address shown in the terminal (usually http://localhost:5173).
+
+## Features
+Submit feedback by category, filter, search, upvote, delete, character count,
+empty state, and saving in the browser with localStorage.
